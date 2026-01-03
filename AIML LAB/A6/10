@@ -1,0 +1,5 @@
+import random
+
+# Choose 2 unique random numbers between 1 and 36
+numbers = random.sample(range(1, 37), 2)
+print(numbers)
